@@ -1,0 +1,1 @@
+Document is [here](http://lokka.org/document)!
