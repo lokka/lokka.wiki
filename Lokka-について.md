@@ -35,14 +35,14 @@ MIT ライセンス。
 ## バージョン情報・更新履歴
 プロジェクトが始まったときの名前は Pyha でしたが、途中で Lokka に変わりました。
 
-[Lokka 0.5.0 released](http://lokka.org/39)
-[Lokka 0.4.0 released](http://lokka.org/34)
-[Lokka 0.3.0 Released](http://lokka.org/18)
-[Lokka 0.2.0 Released](http://lokka.org/17)
-[Lokka 0.1.0 Released](http://lokka.org/13)
-[Pyha 0.0.3, 0.0.4 Released](http://lokka.org/8)
-[Pyha 0.0.2 Released](http://lokka.org/7)
-[Pyha 0.0.1 Released](http://lokka.org/1)
+*[Lokka 0.5.0 released](http://lokka.org/39)
+*[Lokka 0.4.0 released](http://lokka.org/34)
+*[Lokka 0.3.0 Released](http://lokka.org/18)
+*[Lokka 0.2.0 Released](http://lokka.org/17)
+*[Lokka 0.1.0 Released](http://lokka.org/13)
+*[Pyha 0.0.3, 0.0.4 Released](http://lokka.org/8)
+*[Pyha 0.0.2 Released](http://lokka.org/7)
+*[Pyha 0.0.1 Released](http://lokka.org/1)
 
 
 
