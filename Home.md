@@ -9,7 +9,7 @@
 ## [Lokka について](wiki/Lokka について)
 
 * Lokka とは
-* Lokka の特徴
+* Lokka の目標
 * ブログ入門 - ブログの機能と Lokka
 * 日本語で使うには
 * 利用許諾条件（ライセンス）
