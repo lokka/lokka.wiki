@@ -1,136 +1,126 @@
-## Lokka 日本語版
+## Lokka Documentation
 
-これは Lokka - CMS for Cloud の公式オンラインマニュアル（ドキュメント）であり、Lokka に関する百科事典です。日本語版では、日本語ユーザ向けのノウハウ・資料などの情報を Wiki で蓄積・整理して、日本語ユーザ同士で共有しています。コンテンツはいつでも誰でも編集できます。
+This is the official online manual (documentation) for Lokka - CMS for Cloud, and serves as an encyclopedia for everything related to Lokka. Anyone can edit the content at any time.
 
-## お知らせ
+## [About Lokka](wiki/About-Lokka)
 
-個別プラグインの日本語情報の共有について検討中： 要望やコメントをお寄せください。
+* What is Lokka
+* Lokka's Goals
+* Blogging Basics - Blog Features and Lokka
+* License
+* Version History / Changelog
+* Screenshots
 
-## [Lokka について](wiki/Lokka について)
+## Installation
 
-* Lokka とは
-* Lokka の目標
-* ブログ入門 - ブログの機能と Lokka
-* 日本語で使うには
-* 利用許諾条件（ライセンス）
-* バージョン情報・更新履歴
-* スクリーンショット集 - 画面見本
+* Getting Started
+   1. Before Installing - Requirements
+       * Preparing a Server - System Requirements
+         Installing on CentOS
+       * Hosting Provider Information
+   2. Installation
+       * Organizing Files into a Subdirectory
+       * Editing config.ru
+   3. Post-Installation Steps
+* Importing Content from Other Systems
 
-## Lokka の設置
+## [Settings and Basic Usage](wiki/Settings-and-Basic-Usage)
 
-* スタートガイド
-   1. インストールの前に - 必要なもの
-       * サーバの用意 - 動作要件
-         CentOS へのインストール
-　　　　　 http://selfkleptomaniac.org/archives/1435
-       * レンタルサーバ情報
-   2. インストール
-       * ファイルをサブディレクトリにまとめる
-       * config.ru の編集
-   3. インストール後に行なうこと
-* 他システムからコンテンツを取り込む
+* Admin Panel - Lokka's Control Panel
+* User Settings
+* Site-wide Settings
+* Creating Categories to Organize Posts
+* Writing Blog Posts
+* Comments, Trackbacks, and Pingbacks
+* Feed Distribution
+* Switching Themes (Site Design)
+* Creating Static Pages
+* Creating a Blogroll
+* Permalink Settings - Customizing URL Formats
+* Extending Functionality with Plugins
 
-## 設定と基本的な使い方
+## [Administration and Maintenance](wiki/Administration-and-Maintenance)
 
-* 管理パネル - Lokka の操作画面
-* 登録ユーザの設定
-* ブログ全体の設定
-* 投稿を分類するカテゴリーを作る
-* ブログに投稿する
-* コメント・トラックバック・ピンバック
-* フィード配信
-* テーマ（サイトデザイン）の切り替え
-* 固定ページを作る
-* リンク集を作る
-* パーマリンク設定 - URL 形式をカスタマイズ
-* プラグインで機能を拡張する
+* Creating Backups
+* Uploading Data to Heroku
+* Upgrading to the Latest Version
+    * Note: Pre-upgrade Precautions
+* Migrating Lokka
 
-## [管理・メンテナンス](wiki/管理・メンテナンス)
+## Help
 
-* バックアップを取る
-* Heroku にデータをアップロードする
-* 最新版にアップグレードする
-    * 注 アップグレード前の注意
-* Lokka の引っ越し
+* FAQ - Frequently Asked Questions
+* Changing / Resetting Login Password
+* Multibyte / CJK Character Issues
+* Safe Mode Restrictions and Workarounds
+* Database Recovery
+* Using the Support Forum
+* Glossary
+* Links
 
-## ヘルプ
-
-* FAQ - よくある質問と答え
-* ログインパスワードの変更・再発行
-* 日本語・マルチバイト特有の問題
-* セーフモードによる制限と対処方法
-* データベースの復元
-* サポートフォーラムの利用
-* 用語集
-* リンク集
-
-## チュートリアル動画
+## Tutorial Videos
 
 * Lokka.tv
-    * 日本語による動画
-* Lokka.tv | dotSUB（字幕）
-    * 日本語音声で見られるもの
-    * 日本語字幕で見られるもの
 
-## [投稿・コメント・トラックバック](wiki/投稿・コメント・トラックバック)
-### 投稿
-* ブログに投稿する
-* 投稿ブックマークレットで投稿する
-* メールによる投稿（モブログ）
-* 画像とファイルの添付 
-* スマイリーの使い方 
-* カスタムフィールドの使い方
-### コメント・トラックバック・ピンバック
-* ディスカッション設定
-* コメントスパム対策
-* スパム対策プラグイン Akismet
+## [Posts, Comments, and Trackbacks](wiki/Posts-Comments-and-Trackbacks)
+### Writing Posts
+* Writing Blog Posts
+* Posting via Bookmarklet
+* Posting by Email (Moblog)
+* Attaching Images and Files
+* Using Smilies
+* Using Custom Fields
+### Comments, Trackbacks, and Pingbacks
+* Discussion Settings
+* Comment Spam Prevention
+* Anti-Spam Plugin: Akismet
 
-## デザインとレイアウト
+## Design and Layout
 
-* 「テーマ」機能を使って、Lokka 本体をいじることなく、サイトデザイン・レイアウト・表示情報をカスタマイズ
-* テーマの使い方
-* サイドバーの変更（ウィジェット）
-* 固定ページ用テンプレート
-* テーマの作成 - 構造・各ファイルの役割
-* テンプレート入門 - 仕組み
-* テンプレート階層 - テンプレートファイル名の優先順位
-* テンプレートタグ一覧
-* 条件分岐タグ - ページ状態で出力切替
-* インクルードタグ - 部品の読み込み
-* ループ - 記事出力部分
+* Customize site design, layout, and displayed information using the "Theme" feature without modifying Lokka's core
+* How to Use Themes
+* Changing the Sidebar (Widgets)
+* Static Page Templates
+* Creating Themes - Structure and File Roles
+* Template Basics - How It Works
+* Template Hierarchy - Template Filename Priority
+* Template Tag Reference
+* Conditional Tags - Switching Output Based on Page State
+* Include Tags - Loading Partials
+* Loops - Post Output
 
-## 機能拡張・開発
-### プラグイン
-* プラグインの作成
-* プラグイン API
-    * アクションフック一覧
-    * フィルターフック一覧
-* » その他のプラグイン資料
+## Extension and Development
+### Plugins
+* Creating Plugins
+* Plugin API
+    * Action Hook Reference
+    * Filter Hook Reference
+* Other Plugin Resources
 
-### データベース・開発
-* DB テーブルと項目一覧
-* Lokka の翻訳・日本語化
-* Lokka コーディング基準
-* 関数リファレンス
-* バグの報告
+### Database and Development
+* Database Tables and Fields
+* Translating / Localizing Lokka
+* Lokka Coding Standards
+* Function Reference
+* Reporting Bugs
 
-## コミュニティ・協力
+## Community and Contributing
 
-* Lokka への協力
-* サポートフォーラム・ボランティアになるには /en
-* 日本語フォーラム - 情報交換・交流
-* LokkaBench - 地域コミュニティ
+* Contributing to Lokka
+* Becoming a Support Forum Volunteer
+* Community Forums
+* LokkaBench - Regional Communities
 
-## ドキュメント整備
-* 協力できることを探す
-* 編集ガイド
+## Documentation
+* Finding Ways to Contribute
+* Editing Guide
 
-## さくいん
-* サイト内全ページ一覧
-* カテゴリ別ページ一覧（ツリー形式）
-* 新着ページ
+## Index
+* All Pages
+* Pages by Category (Tree View)
+* Recent Pages
 
-## ツール
-* ドキュメント横断検索
-* プラグイン横断検索
-* フォーラム横断検索
+## Tools
+* Cross-documentation Search
+* Cross-plugin Search
+* Cross-forum Search

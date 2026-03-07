@@ -1,4 +1,6 @@
-暫定版です。
+# Plugin List
+
+This is a provisional list.
 
 * [Akismet](https://github.com/yagitoshiro/lokka-akismet)
 * [Calendar](https://github.com/nkmrshn/lokka-calendar)
